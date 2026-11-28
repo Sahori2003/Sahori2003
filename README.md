@@ -1,61 +1,70 @@
-<h1 align="center">Hey there, I'm Raa'd 👋</h1>
+<div align="center">
 
-<p align="center">
-  <strong>Data Scientist | Data Analyst</strong><br>
-  Passionate about building intelligent systems that solve real-world problems.
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sahori2003/Sahori2003/main/dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sahori2003/Sahori2003/main/light.svg"><img width="100%" alt="Raa'd AL Sahori, Full Stack .NET Developer, Data and AI" src="https://raw.githubusercontent.com/Sahori2003/Sahori2003/main/light.svg"></picture>
 
----
+<a href="https://www.linkedin.com/in/raad-al-sahori/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>&nbsp;&nbsp;<a href="mailto:raad3sahori@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-10B981?style=for-the-badge&logo=gmail&logoColor=white"></a>&nbsp;&nbsp;<a href="https://sahori2003.github.io/my-portfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white"></a>
 
-### 🚀 About Me
-- 💼 1 year of practical experience in **Data Science**, **Data Analysis**, and **Developing Dashboards and Reports**.
-- 🔬 Specialized in **Dashboard & Report Development**, **Sales Forecasting**, **NER Product Matching**, and **Machine Learning Models**.
-- 🧱 Previous experience includes:
-  - 🔹 **Tasdeer MC** — Worked as a **Data Analyst**, responsible for data cleaning, analysis, and generating analytical reports to support business decisions.
-  - 🔹 **Aumet** — Worked as a **Data Scientist** in the **healthcare and pharmacy domain**, focusing on data analysis, forecasting, and machine learning solutions.
-  - 🔹 **Shai for AI** — **Data Analyst Trainee**, gained hands-on experience in data analysis, dashboard development, reporting, and real-world business use cases.
-- 🌍 Based in **Amman, Jordan** — open to remote/global opportunities.
-- 🎓 **Bachelor’s Degree in Data Science and AI** — The Hashemite University | **GPA:** "Very Good"
+</div>
 
----
+## About
 
-### 🧾 Certifications
-- 🟩 **IBM Data Engineering | Coursera**
-- 🟨 **Data Analyst in Power BI | DataCamp**
-- 🟥 **Data Science and AI | AI Coding acadmy**
+Full Stack .NET Developer building enterprise web applications with ASP.NET Core MVC and SQL Server, backed by a B.Sc. in Data Science and AI and hands-on work in Python, machine learning and analytics.
 
----
+## Experience
 
-### 📫 Connect With Me
+| Role | Company | Period |
+|---|---|---|
+| **Full Stack .NET Developer** | ZliousTech | Jan 2026 - Present |
+| **Data Scientist Intern** | Aumet | Oct 2025 - Dec 2025 |
+| **Data Analysis Intern** | Tasdeer MC | Aug 2025 - Dec 2025 |
+| **Data Analysis Intern** | SHAI For AI | Jul 2025 - Sep 2025 |
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/raad-al-sahori/" target="_blank">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:raad3sahori@gmail.com">
-    <img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://sahori2003.github.io/my-portfolio/" target="_blank">
-  <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+<details>
+<summary><b>What I worked on</b></summary>
 
-</p>
+- **ZliousTech:** .NET 8 enterprise applications, scalable business logic, SQL Server database design, external API integration, recursive processing of hierarchical data, EF Core Code First and LINQ, responsive UI, Arabic and English localization.
+- **Aumet:** machine learning and time series forecasting for healthcare and pharmacy, FastAPI services, embeddings and vector databases.
+- **Tasdeer MC:** performance monitoring, analysis and reporting, automation with Python and Excel.
+- **SHAI For AI:** SQL, Python, Excel, data cleaning and interactive Power BI dashboards.
 
----
+</details>
 
-### 🛠️ Tech Stack
+## Featured projects
 
-- **Languages:** Python, SQL
-- **Libraries:** Pandas, NumPy, PyTorch, Scikit-learn, Matplotlib, FastAPI, Streamlit, Tensorflow, HuggingFace
-- **Data Analysis:** Power BI 
-- **Data Engineering:** Apache Airflow, Docker
-- **Search & Retrieval:** FAISS, Embedding Model
-- **ML Ops & Cloud:** Docker, Git, GitHub
+| Project | What it does |
+|---|---|
+| [**Pharmacy Demand Forecasting**](https://github.com/Sahori2003/pharmacy-demand-forecasting) | Forecasts drug demand with per-drug SARIMA, a global CatBoost model and a performance-based ensemble |
+| [**Product Matching**](https://github.com/Sahori2003/product-matching) | Semantic search API that maps product aliases to SKUs with spaCy NER, embeddings, FAISS and FastAPI |
+| [**Product Transliteration**](https://github.com/Sahori2003/product-transliteration) | Arabic-English product name transliteration pipeline using Transformers |
+| [**Employee Performance Dashboard**](https://github.com/Sahori2003/Employee-Performance-Dashboard) | Power BI dashboard for targets, departmental efficiency and satisfaction, with advanced DAX |
+| [**LEGO Dashboard**](https://github.com/Sahori2003/LEGO-Dashboard) | Interactive Power BI analysis with DAX, custom tooltips and bookmarks |
+| [**Web Scraping Amazon**](https://github.com/Sahori2003/Web-Scraping-Amazon) | Amazon web scraping in a Jupyter notebook |
+| **Brain Tumor Segmentation** (graduation project) | Detects and segments brain tumors in MRI images with SwinUNETR |
+| **House Price Prediction** | Regression models with preprocessing, feature engineering and visualization |
+| **Loan Approval Prediction** | Classification with SMOTE for class imbalance and CatBoost |
+| **Car Sales Dashboard** | Power BI and DAX dashboard for sales trends and regional insights |
 
----
+## Certifications and awards
 
-### 📈 GitHub Stats
+- **AWS Certified Cloud Practitioner**, Amazon Web Services, Jul 2026
+- **Data Analyst in Power BI**, DataCamp, Feb 2024 - Mar 2025
+- **Full Course in Data Science and AI**, AI Coding Academy, Oct 2024 - Apr 2025
+- **Python Project for Data Engineering**, Coursera, Mar 2024
+- **IBM Introduction to Data Engineering**, Coursera, Mar 2024
+- **First Place**, The Skyfall Conundrum Competition (Advanced Data Analysis and Machine Learning), The Hashemite University
+- **Graduation Project Recognition**, among the top projects in the college, The Hashemite University
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sahori2003&layout=compact&theme=radical" />
-</p>
+**Languages:** Arabic (native), English (professional working proficiency)<br>
+**Strengths:** problem-solving, analytical thinking, teamwork, time management, multitasking
+
+## GitHub activity
+
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sahori2003/Sahori2003/output/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sahori2003/Sahori2003/output/streak.svg"><img width="100%" alt="Contribution streak" src="https://raw.githubusercontent.com/Sahori2003/Sahori2003/output/streak.svg"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sahori2003/Sahori2003/output/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sahori2003/Sahori2003/output/stats.svg"><img width="49%" alt="GitHub stats" src="https://raw.githubusercontent.com/Sahori2003/Sahori2003/output/stats.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sahori2003/Sahori2003/output/langs-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sahori2003/Sahori2003/output/langs.svg"><img width="49%" alt="Top languages" src="https://raw.githubusercontent.com/Sahori2003/Sahori2003/output/langs.svg"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sahori2003/Sahori2003/output/github-snake-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sahori2003/Sahori2003/output/github-snake.svg"><img width="100%" alt="Snake eating my contributions" src="https://raw.githubusercontent.com/Sahori2003/Sahori2003/output/github-snake.svg"></picture>
+
+</div>
