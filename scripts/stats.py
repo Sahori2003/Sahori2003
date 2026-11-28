@@ -9,6 +9,7 @@ from html import escape
 
 USER = os.environ.get('GITHUB_USER', 'Sahori2003')
 OUT = os.environ.get('OUT_DIR', 'dist')
+TZ = timezone(timedelta(hours=3))  # Amman, UTC+3 all year
 THEMES = {
     '': dict(bg='#FFFFFF', line='#D5DEE9', ui='#0E7490', por='#7C3AED', acc='#059669', txt='#0F172A', mut='#64748B'),
     '-dark': dict(bg='#0A101F', line='#1E2A44', ui='#22D3EE', por='#A78BFA', acc='#10B981', txt='#F1F5F9', mut='#94A3B8'),
@@ -37,7 +38,7 @@ def fetch():
     for r in repos:
         for e in r['languages']['edges']:
             langs[e['node']['name']] = langs.get(e['node']['name'], 0) + e['size']
-    now = datetime.now(timezone.utc)
+    now = datetime.now(TZ)
     days, commits = {}, 0
     for y in range(int(u['createdAt'][:4]), now.year + 1):
         c = gql('''query($u:String!,$a:DateTime!,$b:DateTime!){user(login:$u){contributionsCollection(from:$a,to:$b){
